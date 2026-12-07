@@ -1,0 +1,16 @@
+internal-review/
+.Rhistory
+.RData
+.Rproj.user/
+*.csv
+*.xlsx
+*.xls
+*.rds
+*.RData
+*.rdata
+*.rda
+data/
+Data/
+output/
+outputs/
+results/
