@@ -1,35 +1,53 @@
+![ESG Strategy Lab banner](assets/banner.svg)
+
 # ESG Strategy Lab
 
-An interactive R Shiny application for exploring firm-level ESG scores and financial indicators. Bring a compatible CSV to examine trends, compare strategic positions, cluster firm profiles and explore a transparent what-if scenario.
+ESG Strategy Lab is an interactive R Shiny application for exploring firm-level ESG scores and financial indicators. Use your own firm-year CSV to examine ESG trends, compare ESG and valuation profiles, and test a simple change in ESG scores.
 
-## Dashboard
+## Dashboard preview
 
-- **Executive Overview** ? filter observations by sector and year, inspect summary metrics and E/S/G trends, and browse the selected records.
-- **ESG Strategic Matrix** ? compare firm-level average ESG scores and valuation ratios using manual or sample-median thresholds. Choose a linear axis or a logarithmic axis for positive ratios.
-- **Firm Clustering** ? group standardized firm-level E/S/G and valuation profiles with K-means, visualized in two principal components.
-- **Scenario Analysis** ? adjust ESG scores by a chosen number of points and compare the hypothetical mean with the baseline.
+![ESG Strategy Lab with the Executive Overview tab open and no CSV uploaded](assets/dashboard-empty.png)
 
-The app begins in an empty state and does not generate or bundle empirical data. All four views use the current filters.
+*The local Shiny app at startup, before a CSV is uploaded. The preview contains no research data or empirical results.*
 
-## Technology
+## Research workflow
 
-Built with **R**, **Shiny**, **ggplot2**, **Plotly**, **DT** and **htmltools**. See [DEPENDENCIES.md](DEPENDENCIES.md) for the dependency and environment details.
+![Upload a firm-year CSV, validate the inputs, then filter by sector and year. The selection feeds the Executive Overview, ESG Strategic Matrix, Firm Clustering, and Scenario Analysis.](assets/workflow.svg)
+
+## Dashboard modules
+
+| Module | What you can explore |
+| --- | --- |
+| **Executive Overview** | Review firm and observation counts, mean ESG and valuation ratios, annual E/S/G trends, and the underlying filtered records. |
+| **ESG Strategic Matrix** | Compare firm-level mean ESG scores and valuation ratios in four quadrants. Set your own cutoffs or use sample medians. Use a linear axis or a logarithmic valuation axis for positive ratios. |
+| **Firm Clustering** | Choose the number of K-means clusters to explore groups of firms with similar E/S/G and valuation profiles. View the groups on the first two principal components. |
+| **Scenario Analysis** | Apply a fixed point change to the selected ESG scores, constrain the adjusted scores to the chosen scale, and compare their mean with the baseline. |
 
 ## Run locally
 
-Open R in this folder and run:
+Open R in the project directory and run:
 
 ```r
-source("install_packages.R") # optional: install missing packages explicitly
+source("install_packages.R") # Optional: install missing packages
 shiny::runApp(".")
 ```
 
-Upload an authorized CSV and select the matching ESG score scale. The required columns and validation rules are documented in [DATA_SPEC.md](DATA_SPEC.md). No personal paths or external research files are required. Shiny handles uploads using temporary files; use a trusted local environment for sensitive data.
+The app uses **R**, **Shiny**, **ggplot2**, **Plotly**, **DT**, and **htmltools**. See the [dependency and environment notes](DEPENDENCIES.md).
 
-## Method and limitations
+## Data requirements
 
-The matrix and clustering use firm-level means across selected years. Median cutoffs use complete firm profiles in the current matrix view. Log mode excludes non-positive valuation ratios from that plot only. Clustering standardizes the E, S, G and valuation inputs and uses PCA solely for the visual projection. The scenario adjusts scores arithmetically and clips them to the chosen scale; it does not predict financial outcomes.
+Upload an authorized UTF-8 CSV with one row per firm and year. Choose the score scale that matches all four ESG score columns (0–10 or 0–100). See the [CSV data specification](DATA_SPEC.md) for required fields, units, missing values, and validation rules.
 
-Results depend on the definitions, quality and coverage of the uploaded data. ESG scores differ in meaning across providers. The valuation ratio must have a documented definition and compatible units; the legacy CSV field name `tobin_q` does not validate it as Tobin's Q. These tools are descriptive and exploratory, not causal evidence, validated investment forecasts or investment advice. The application does not reproduce the original project's regression results.
+The app starts with no data. It requires no personal paths or external research files. Shiny uses temporary files for uploads, so use a trusted local environment for sensitive data.
 
-No datasets, empirical charts, research paper or model output are included. Review data permissions, attribution and ownership before publishing this candidate. No software license is asserted pending that review.
+## Methods and limitations
+
+The strategic matrix and clustering use firm-level means across selected years. Median cutoffs use complete firm profiles in the current matrix view. Logarithmic mode excludes non-positive firm-level valuation ratios from that view only. K-means uses standardized E, S, G, and valuation inputs. PCA is used only to project the groups into two dimensions for display. The scenario is an arithmetic change to ESG scores and does not predict financial outcomes.
+
+Results depend on the definitions, quality, and coverage of the uploaded data. ESG scores can differ in meaning across providers. Document the valuation ratio and use compatible units. The legacy CSV field name `tobin_q` does not establish that the measure is Tobin's Q.
+
+The Dashboard supports descriptive and exploratory analysis. Its outputs do not establish causality or constitute validated investment forecasts or investment advice. This release does not reproduce the original project's regression results.
+
+## Release scope
+
+This release includes no datasets, empirical charts, research paper, or model output. Confirm data permissions, attribution, and ownership before publishing. No software license is asserted pending that review.

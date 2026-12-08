@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="536" viewBox="0 0 1200 536" role="img" aria-labelledby="title desc">
+  <title id="title">ESG Strategy Lab research workflow</title>
+  <desc id="desc">Upload a firm-year CSV, validate the input and filter by sector and year. The selection feeds the overview, strategic matrix, clustering and scenario analysis.</desc>
+  <rect x="1" y="1" width="1198" height="534" rx="24" fill="#f8f5ec" stroke="#cbd8cf" stroke-width="2"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#102e2b">
+    <text x="54" y="66" font-weight="700" font-size="35">Research workflow</text>
+    <text x="54" y="98" fill="#4d675d" font-size="19">The four Dashboard modules share the same filtered observations.</text>
+    <g transform="translate(54,128)">
+      <rect width="335" height="116" rx="13" fill="#102e2b"/>
+      <text x="21" y="36" fill="#f8f5ec" font-size="23" font-weight="700">Upload CSV</text>
+      <text x="21" y="68" fill="#cae0d3" font-size="17">Authorized firm-year data</text>
+      <text x="21" y="91" fill="#cae0d3" font-size="17">Select the ESG score scale</text>
+    </g>
+    <g transform="translate(432,128)">
+      <rect width="335" height="116" rx="13" fill="#102e2b"/>
+      <text x="21" y="36" fill="#f8f5ec" font-size="23" font-weight="700">Validate input</text>
+      <text x="21" y="68" fill="#cae0d3" font-size="17">Check headers and score ranges</text>
+      <text x="21" y="91" fill="#cae0d3" font-size="17">Check firm-year uniqueness</text>
+    </g>
+    <g transform="translate(810,128)">
+      <rect width="335" height="116" rx="13" fill="#102e2b"/>
+      <text x="21" y="36" fill="#f8f5ec" font-size="23" font-weight="700">Filter observations</text>
+      <text x="21" y="68" fill="#cae0d3" font-size="17">Select sectors and years</text>
+      <text x="21" y="91" fill="#cae0d3" font-size="17">Share the selection across views</text>
+    </g>
+    <path d="M395 186H424m-7-6 7 6-7 6M773 186H802m-7-6 7 6-7 6M977.5 244V304M179 304H1020M460 304V346M739 304V346M1020 304V346M179 304V346" fill="none" stroke="#557e70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="m173 339 6 7 6-7m269 0 6 7 6-7m267 0 6 7 6-7m269 0 6 7 6-7" fill="none" stroke="#557e70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <g transform="translate(54,354)">
+      <rect width="251" height="92" rx="12" fill="#e4ece4" stroke="#b8cabe"/>
+      <text x="15" y="36" font-size="20" font-weight="700">Executive Overview</text>
+      <text x="15" y="63" fill="#36564c" font-size="15">Summaries and pillar trends</text>
+    </g>
+    <g transform="translate(334,354)">
+      <rect width="251" height="92" rx="12" fill="#e4ece4" stroke="#b8cabe"/>
+      <text x="15" y="36" font-size="20" font-weight="700">ESG Strategic Matrix</text>
+      <text x="15" y="63" fill="#36564c" font-size="15">ESG and valuation thresholds</text>
+    </g>
+    <g transform="translate(614,354)">
+      <rect width="251" height="92" rx="12" fill="#e4ece4" stroke="#b8cabe"/>
+      <text x="15" y="36" font-size="20" font-weight="700">Firm Clustering</text>
+      <text x="15" y="63" fill="#36564c" font-size="15">K-means with a PCA projection</text>
+    </g>
+    <g transform="translate(894,354)">
+      <rect width="251" height="92" rx="12" fill="#e4ece4" stroke="#b8cabe"/>
+      <text x="15" y="36" font-size="20" font-weight="700">Scenario Analysis</text>
+      <text x="15" y="63" fill="#36564c" font-size="15">Bounded ESG point adjustment</text>
+    </g>
+    <path d="M54 476H1146" stroke="#cbd8cf"/>
+    <text x="54" y="507" font-size="17" fill="#4d675d">Interpret each view in light of data coverage, score definitions and valuation units.</text>
+  </g>
+</svg>

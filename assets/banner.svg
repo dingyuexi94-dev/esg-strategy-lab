@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="334" viewBox="0 0 1200 334" role="img" aria-labelledby="title desc">
+  <title id="title">ESG Strategy Lab</title>
+  <desc id="desc">Sustainable finance research dashboard, with an abstract leaf and grid illustration.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1">
+      <stop stop-color="#102e2b"/>
+      <stop offset="1" stop-color="#1b493e"/>
+    </linearGradient>
+    <pattern id="grid" width="31" height="31" patternUnits="userSpaceOnUse">
+      <path d="M31 0H0V31" fill="none" stroke="#a8c8b6" stroke-opacity=".24"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="334" rx="24" fill="url(#background)"/>
+  <path d="M66 72H108" stroke="#a6c8b3" stroke-width="3"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="124" y="78" fill="#b6d0c2" font-size="16" font-weight="700" letter-spacing="3">SUSTAINABLE FINANCE</text>
+    <text x="61" y="173" fill="#f8f5eb" font-size="78" font-weight="700" letter-spacing="-3">ESG Strategy Lab</text>
+    <text x="67" y="221" fill="#c9ded1" font-size="25">An interactive research dashboard for firm-level analysis</text>
+    <path d="M67 253H689" stroke="#709589" stroke-opacity=".65"/>
+    <text x="67" y="282" fill="#a9c7b7" font-size="17">ESG scores, valuation ratios and what-if scenarios</text>
+  </g>
+  <rect x="831" y="43" width="304" height="248" rx="16" fill="#153830" stroke="#709589"/>
+  <rect x="853" y="63" width="260" height="208" rx="7" fill="url(#grid)"/>
+  <circle cx="983" cy="167" r="91" fill="none" stroke="#739786" stroke-dasharray="3 7"/>
+  <path d="M905 232C900 145 959 97 1064 89C1052 184 1006 244 925 230Z" fill="#a3c3ae"/>
+  <path d="M895 246L1038 114M941 201L937 161M964 181L1017 182M986 160L988 124" fill="none" stroke="#234e41" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="1087" cy="246" r="5" fill="#eee9d9"/>
+</svg>

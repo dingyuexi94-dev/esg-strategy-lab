@@ -15,7 +15,7 @@ Provide a UTF-8 CSV with a header and one row per firm and year. Field names are
 | `roa` | number | Return on assets; use a consistent unit, e.g. 0.05 for 5%. |
 | `leverage` | number | Leverage ratio; use a consistent definition and unit. |
 
-All four ESG score columns must use the same sidebar-selected 0?10 or 0?100 scale. The app validates the range; it does not rescale values. Numeric fields other than `year` may be empty or `NA`; missing values are excluded from relevant summaries. Non-numeric and infinite values are rejected. Firm-level calculations use means over available selected years, so different fields may use different numbers of observations.
+All four ESG score columns must use the same sidebar-selected 0–10 or 0–100 scale. The app validates the range; it does not rescale values. Numeric fields other than `year` may be empty or `NA`; missing values are excluded from relevant summaries. Non-numeric and infinite values are rejected. Firm-level calculations use means over available selected years, so different fields may use different numbers of observations.
 
 ## Valuation ratio: legacy field and measurement
 
